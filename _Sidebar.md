@@ -2,6 +2,7 @@
 * ゲームルール
   * [[基本ルール]](https://github.com/ShitakenoTeiou/Tgame/wiki/%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%AB)
   * [[ゲームの流れ]](https://github.com/ShitakenoTeiou/Tgame/wiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%B5%81%E3%82%8C)
+　* [[マップとマス]](https://github.com/ShitakenoTeiou/Tgame/wiki/%E3%81%99%E3%81%94%E3%82%8D%E3%81%8F%E3%81%AE%E3%83%9E%E3%83%83%E3%83%97%E3%81%A8%E3%83%9E%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
   * [[用語集]](https://github.com/ShitakenoTeiou/Tgame/wiki/%E7%94%A8%E8%AA%9E)
   * [[チャンスカード]](https://github.com/ShitakenoTeiou/Tgame/wiki/%E3%83%81%E3%83%A3%E3%83%B3%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89)
 * 機能周りの仕様
