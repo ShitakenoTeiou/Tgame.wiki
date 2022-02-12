@@ -1,4 +1,10 @@
 * [[home]]
+* 説明書
+
+* 要求定義（仕様）
+
+* 要件定義（設計）
+
 * 仕様寄りの情報
   * [[基本ルール]](https://github.com/ShitakenoTeiou/Tgame/wiki/%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%AB)
   * [[ゲームの流れ]](https://github.com/ShitakenoTeiou/Tgame/wiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%B5%81%E3%82%8C)
