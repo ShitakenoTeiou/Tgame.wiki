@@ -27,14 +27,14 @@
 
 # ゲームの流れ
 　TGameのルールを、ゲーム進行と一緒にご説明します。Tgameには以下のようないくつかのフェイズとステップが存在します。
-* 開始準備フェイズ
-* ターン処理フェイズ
-  * チャンスカードステップ
-  * 出目チャレンジステップ
-  * コマ進行ステップ
-* ターンチェンジフェイズ
-* ラウンド更新フェイズ
-* 終了フェイズ
+* [開始準備フェイズ](https://github.com/ShitakenoTeiou/Tgame/wiki/TGame%EF%BC%88%E4%BB%AE%EF%BC%89%E3%81%AE%E9%81%8A%E3%81%B3%E6%96%B9#%E9%96%8B%E5%A7%8B%E6%BA%96%E5%82%99%E3%83%95%E3%82%A7%E3%82%A4%E3%82%BA)
+* [ターン処理フェイズ](https://github.com/ShitakenoTeiou/Tgame/wiki/TGame%EF%BC%88%E4%BB%AE%EF%BC%89%E3%81%AE%E9%81%8A%E3%81%B3%E6%96%B9#%E3%82%BF%E3%83%BC%E3%83%B3%E5%87%A6%E7%90%86%E3%83%95%E3%82%A7%E3%82%A4%E3%82%BA)
+  * [チャンスカードステップ](https://github.com/ShitakenoTeiou/Tgame/wiki/TGame%EF%BC%88%E4%BB%AE%EF%BC%89%E3%81%AE%E9%81%8A%E3%81%B3%E6%96%B9#%E3%83%81%E3%83%A3%E3%83%B3%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B9%E3%83%86%E3%83%83%E3%83%97)
+  * [出目チャレンジステップ](https://github.com/ShitakenoTeiou/Tgame/wiki/TGame%EF%BC%88%E4%BB%AE%EF%BC%89%E3%81%AE%E9%81%8A%E3%81%B3%E6%96%B9#%E5%87%BA%E7%9B%AE%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E3%82%B9%E3%83%86%E3%83%83%E3%83%97)
+  * [コマ進行ステップ](https://github.com/ShitakenoTeiou/Tgame/wiki/TGame%EF%BC%88%E4%BB%AE%EF%BC%89%E3%81%AE%E9%81%8A%E3%81%B3%E6%96%B9#%E3%82%B3%E3%83%9E%E9%80%B2%E8%A1%8C%E3%82%B9%E3%83%86%E3%83%83%E3%83%97)
+* [ターンチェンジフェイズ](https://github.com/ShitakenoTeiou/Tgame/wiki/TGame%EF%BC%88%E4%BB%AE%EF%BC%89%E3%81%AE%E9%81%8A%E3%81%B3%E6%96%B9#%E3%82%BF%E3%83%BC%E3%83%B3%E3%83%81%E3%82%A7%E3%83%B3%E3%82%B8%E3%83%95%E3%82%A7%E3%82%A4%E3%82%BA)
+* [ラウンド更新フェイズ](https://github.com/ShitakenoTeiou/Tgame/wiki/TGame%EF%BC%88%E4%BB%AE%EF%BC%89%E3%81%AE%E9%81%8A%E3%81%B3%E6%96%B9#%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E6%9B%B4%E6%96%B0%E3%83%95%E3%82%A7%E3%82%A4%E3%82%BA)
+* [終了フェイズ](https://github.com/ShitakenoTeiou/Tgame/wiki/TGame%EF%BC%88%E4%BB%AE%EF%BC%89%E3%81%AE%E9%81%8A%E3%81%B3%E6%96%B9#%E7%B5%82%E4%BA%86%E3%83%95%E3%82%A7%E3%82%A4%E3%82%BA)
 
 ## 開始準備フェイズ
 　このフェイズでは、ゲームを開始する準備をするためのフェイズです。
