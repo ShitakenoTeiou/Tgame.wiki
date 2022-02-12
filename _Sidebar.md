@@ -1,6 +1,6 @@
 * [[home]]
 * 説明書
-
+  * [[Tgameの遊び方]](https://github.com/ShitakenoTeiou/Tgame/wiki/TGame%EF%BC%88%E4%BB%AE%EF%BC%89%E3%81%AE%E9%81%8A%E3%81%B3%E6%96%B9)
 * 要求定義（仕様）
 
 * 要件定義（設計）
