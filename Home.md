@@ -2,6 +2,10 @@
 
 [意見収集用フォーム](https://docs.google.com/forms/d/e/1FAIpQLSerR2uGIZrFMrAj9BZmvb8RZxevYROJ9Gi4ffpO5SvwTwaR5g/viewform?usp=sf_link)
 
+### 意見等の集約シートはこちら
+[意見・返答シート](https://docs.google.com/spreadsheets/d/18ufzspGSBV5EmehyNGV8mqRFr8t7zyD-RRmSByXL5ds/edit)
+
+
 
 ### 本wikiで書きたいこと
 # ようこそ
