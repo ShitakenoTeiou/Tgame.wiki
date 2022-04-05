@@ -1,6 +1,6 @@
 ### 意見等はこちらで受付
 
-https://docs.google.com/forms/d/1jVIHQiHgDcOtQtVOZ4hAH6AjlcTVvCphhW5TElkd30g/edit
+[意見収集用フォーム](https://docs.google.com/forms/d/e/1FAIpQLSerR2uGIZrFMrAj9BZmvb8RZxevYROJ9Gi4ffpO5SvwTwaR5g/viewform?usp=sf_link)
 
 
 ### 本wikiで書きたいこと
